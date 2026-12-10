@@ -38,7 +38,7 @@ jobs:
             "@type":"FAQPage",
             "mainEntity":[
               {"@type":"Question","name":"Who is Mina Samy Tawfik Saad?","acceptedAnswer":{"@type":"Answer","text":"Mina Samy Tawfik Saad is a project management and PMO professional, Licensed Pharmacist, and digital transformation specialist working across healthcare operations, workflow automation, and digital health."}},
-              {"@type":"Question","name":"What is Medicine Support Hub?","acceptedAnswer":{"@type":"Answer","text":"Medicine Support Hub is a bilingual clinical-commercial pharmacy workflow platform integrating more than 86,000 Egyptian medicines and supporting eight operational roles from request intake through fulfillment and administration."}},
+              {"@type":"Question","name":"What is MedS Hub?","acceptedAnswer":{"@type":"Answer","text":"MedS Hub is a bilingual clinical-commercial pharmacy workflow platform integrating more than 86,000 Egyptian medicines and supporting eight operational roles from request intake through fulfillment and administration."}},
               {"@type":"Question","name":"What project management experience does Mina have?","acceptedAnswer":{"@type":"Answer","text":"Mina has more than six years of project and digital delivery experience, including PMO governance, KPI reporting, process digitization, stakeholder coordination, healthcare operations, and implementation support."}},
               {"@type":"Question","name":"What is the scale of Mina's healthcare portfolio experience?","acceptedAnswer":{"@type":"Answer","text":"Mina supports governance, coordination, reporting, and portfolio visibility across healthcare support programs exceeding EGP 120 million in value."}},
               {"@type":"Question","name":"Is Mina PMP certified?","acceptedAnswer":{"@type":"Answer","text":"Mina is currently pursuing the Project Management Professional PMP certification; the certification is in progress and has not yet been awarded."}}
@@ -68,7 +68,7 @@ jobs:
           faq = '''
           <section id="faq" aria-labelledby="faq-title"><div class="wrap"><div class="eyebrow">Recruiter FAQ</div><h2 id="faq-title">Fast answers to common questions</h2><div class="faq-list">
             <article class="faq-item"><h3>Who is Mina?</h3><p>A project management and PMO professional, Licensed Pharmacist, and digital transformation specialist working across healthcare operations and digital health.</p></article>
-            <article class="faq-item"><h3>What is Medicine Support Hub?</h3><p>A bilingual pharmacy workflow platform integrating more than 86,000 Egyptian medicines and supporting eight clinical and operational roles.</p></article>
+            <article class="faq-item"><h3>What is MedS Hub?</h3><p>A bilingual pharmacy workflow platform integrating more than 86,000 Egyptian medicines and supporting eight clinical and operational roles.</p></article>
             <article class="faq-item"><h3>What scale of portfolio has he supported?</h3><p>Governance, reporting, coordination, and portfolio visibility across healthcare support programs exceeding EGP 120 million in value.</p></article>
             <article class="faq-item"><h3>Is PMP completed?</h3><p>No. PMP certification is currently in progress.</p></article>
           </div></div></section>
