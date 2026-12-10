@@ -13,7 +13,7 @@ Instead of only reading pages, visitors can now complete a learning journey:
 - 90-Day Implementation Playbook: https://minasami.github.io/implementation-playbook/
 - Benefits Realization Tracker: https://minasami.github.io/benefits-realization-tracker/
 - Proof Room: https://minasami.github.io/proof-room/
-- Medicine Support Hub Case Study: https://minasami.github.io/medicine-support-hub/
+- MedS Hub Case Study: https://minasami.github.io/medicine-support-hub/
 - Proof Review Trail: https://minasami.github.io/proof-review-trail/
 - Evidence Quality Scorecard: https://minasami.github.io/evidence-quality-scorecard/
 - Learning Lab: https://minasami.github.io/learning-lab/

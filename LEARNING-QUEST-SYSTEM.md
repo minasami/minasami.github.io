@@ -15,7 +15,7 @@ The quest panel gives visitors a simple path through the platform:
 3. Implementation Playbook
 4. Benefits Realization Tracker
 5. Proof Room
-6. Medicine Support Hub
+6. MedS Hub
 
 Progress is stored locally in the visitor's browser. No backend account, login or personal data is required.
 

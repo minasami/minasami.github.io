@@ -38,7 +38,7 @@ Keep shared CSS and JavaScript understandable as the platform grows. This invent
 | Asset | Role | Change rule |
 | --- | --- | --- |
 | `/assets/case-study-proof-router.js` | Connects case-study pages to proof routes. | Preserve proof paths and claim-safety routes. |
-| `/assets/medicine-support-hub-deployment.js` | Supports Medicine Support Hub deployment messaging. | Keep deployment claims current and evidence-backed. |
+| `/assets/medicine-support-hub-deployment.js` | Supports MedS Hub deployment messaging. | Keep deployment claims current and evidence-backed. |
 
 ## Learning and engagement assets
 

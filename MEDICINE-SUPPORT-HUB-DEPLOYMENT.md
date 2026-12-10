@@ -1,6 +1,6 @@
-# Medicine Support Hub Deployment Evidence
+# MedS Hub Deployment Evidence
 
-Medicine Support Hub is now represented as a more complete production-style digital health project.
+MedS Hub is now represented as a more complete production-style digital health project.
 
 ## Current implementation signals
 
@@ -16,7 +16,7 @@ Medicine Support Hub is now represented as a more complete production-style digi
 
 Use wording like:
 
-> Medicine Support Hub is a GitHub-integrated, Vercel-hosted, Appwrite Cloud and Supabase backed digital health platform for medicine support workflows, accessible at https://medicinesupport.app/medicines.
+> MedS Hub is a GitHub-integrated, Vercel-hosted, Appwrite Cloud and Supabase backed digital health platform for medicine support workflows, accessible at https://medicinesupport.app/medicines.
 
 Avoid wording like:
 

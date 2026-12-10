@@ -24,7 +24,7 @@ Avoid overstating budget ownership, credential status, clinical authority, enter
 
 ## Priority case studies
 
-- Medicine Support Hub
+- MedS Hub
 - Employee Support Program
 
 ## Reviewer route

@@ -5,7 +5,7 @@ Use this as the focused review route for the digital health platform.
 1. Executive Digital Health Tour
 2. Digital Health Leadership Operating Loop
 3. Digital Health Experience Map
-4. Medicine Support Hub Case Study
+4. MedS Hub Case Study
 5. Proof Review Trail
 6. Evidence Quality Scorecard
 7. Claims Registry

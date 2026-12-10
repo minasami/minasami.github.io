@@ -20,7 +20,7 @@ The readiness assessment is upgraded from a simple scoring tool into an executiv
 - First-value section for busy leaders
 - Adoption reality section focused on clinical and executive engagement
 - Stronger CTA: Request a Digital Health Readiness Review with Mina
-- Evidence links to Medicine Support Hub, Transformation Hub, CEO Advisory and Proof Room
+- Evidence links to MedS Hub, Transformation Hub, CEO Advisory and Proof Room
 
 ## Positioning
 

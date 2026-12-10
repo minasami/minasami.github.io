@@ -1,6 +1,6 @@
 # Demo Evidence Standard
 
-Purpose: keep Medicine Support Hub demo evidence public-safe, useful and honest.
+Purpose: keep MedS Hub demo evidence public-safe, useful and honest.
 
 ## Demo data only
 Use sample names, sample organizations and sample records. Do not show private beneficiary, medical, contact or admin-sensitive details.

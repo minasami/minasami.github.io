@@ -5,7 +5,7 @@ Use this before sharing the platform on LinkedIn, with recruiters, or with poten
 ## Before sharing
 - Review the homepage.
 - Review the Executive Digital Health Tour.
-- Review the Medicine Support Hub case study.
+- Review the MedS Hub case study.
 - Review the Proof Review Trail.
 - Review the Claims Registry.
 - Confirm that wording stays evidence-based.

@@ -1,10 +1,10 @@
-# Medicine Support Hub Screenshot Evidence
+# MedS Hub Screenshot Evidence
 
 This note summarizes screenshot evidence provided by Mina without publishing raw screenshots that contain personal or admin details.
 
 ## Evidence received
 
-Three screenshots were provided from the production Medicine Support Hub app at:
+Three screenshots were provided from the production MedS Hub app at:
 
 - https://medicine-support-hub.vercel.app/
 - https://medicine-support-hub.vercel.app/admin
@@ -13,7 +13,7 @@ Three screenshots were provided from the production Medicine Support Hub app at:
 
 ### 1. Public platform landing experience
 
-The landing page presents Medicine Support Hub as a digital health infrastructure platform for medicine access. It communicates an operating model from medicine request to measurable impact and highlights:
+The landing page presents MedS Hub as a digital health infrastructure platform for medicine access. It communicates an operating model from medicine request to measurable impact and highlights:
 
 - beneficiary coordination
 - program management
@@ -55,7 +55,7 @@ The administration interface shows configurable organization and user structures
 
 Use wording like:
 
-> Medicine Support Hub has screenshot evidence of a Vercel-hosted digital health platform with a public landing page, admin dashboard, organization management, role-based access concepts, program records, beneficiary records and timeline events.
+> MedS Hub has screenshot evidence of a Vercel-hosted digital health platform with a public landing page, admin dashboard, organization management, role-based access concepts, program records, beneficiary records and timeline events.
 
 Avoid wording like:
 
@@ -69,4 +69,4 @@ Do not publish raw screenshots until personal identifiers, phone numbers, emails
 
 ## Evidence value
 
-These screenshots strengthen the case study because they show that Medicine Support Hub is not only a written concept. It has visible product surfaces, admin workflows, operational data structures and role-based administration patterns.
+These screenshots strengthen the case study because they show that MedS Hub is not only a written concept. It has visible product surfaces, admin workflows, operational data structures and role-based administration patterns.

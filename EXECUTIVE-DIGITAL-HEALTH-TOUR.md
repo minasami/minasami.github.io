@@ -7,7 +7,7 @@ Recommended route:
 1. Digital Health Leadership Operating Loop
 2. Gamified Digital Health Leadership
 3. Digital Health Readiness Assessment
-4. Medicine Support Hub Case Study
+4. MedS Hub Case Study
 5. Proof Review Trail
 6. Platform Fulfillment Checklist
 

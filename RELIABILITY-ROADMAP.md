@@ -1,6 +1,6 @@
 # Reliability Roadmap
 
-Purpose: track the next reliability maturity steps for Medicine Support Hub.
+Purpose: track the next reliability maturity steps for MedS Hub.
 
 Focus areas:
 

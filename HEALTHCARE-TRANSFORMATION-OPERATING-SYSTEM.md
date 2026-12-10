@@ -29,7 +29,7 @@ Implemented or partially implemented:
 - Benefits Realization Tracker
 - Proof Room
 - Claims Registry
-- Medicine Support Hub case study
+- MedS Hub case study
 - Case Study Proof System
 
 ## Principle

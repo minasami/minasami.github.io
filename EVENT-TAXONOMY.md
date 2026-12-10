@@ -24,7 +24,7 @@ Do not send personal health information, patient details, private document text 
 ### Proof and trust
 
 - `open_proof_room` — visitor opens the Proof Room route.
-- `open_medicine_support_hub` — visitor opens the Medicine Support Hub case or live product route.
+- `open_medicine_support_hub` — visitor opens the MedS Hub case or live product route.
 - `view_projects` — visitor opens projects or project sections.
 - `view_research` — visitor opens research content.
 - `view_publications` — visitor opens publication or insight content.
@@ -45,7 +45,7 @@ Review these signals together rather than optimizing a single metric:
 
 1. Decision Brief generation.
 2. Readiness report print/save actions.
-3. Proof Room and Medicine Support Hub visits.
+3. Proof Room and MedS Hub visits.
 4. Contact clicks after proof or assessment routes.
 5. Recruiter and executive route usage.
 

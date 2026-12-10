@@ -19,7 +19,7 @@ Make the first screen simpler, sharper and more executive. The homepage should r
 
 ### 2. Improve case-study depth
 
-Medicine Support Hub and Employee Support Program should continue to get stronger with clearer structure:
+MedS Hub and Employee Support Program should continue to get stronger with clearer structure:
 
 - problem
 - constraints

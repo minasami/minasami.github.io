@@ -13,7 +13,7 @@ Make the platform easier and more enjoyable to explore while keeping the content
 - Execute the 90-day playbook
 - Prove benefits
 - Inspect proof
-- Study Medicine Support Hub
+- Study MedS Hub
 
 ## Role-based routes
 

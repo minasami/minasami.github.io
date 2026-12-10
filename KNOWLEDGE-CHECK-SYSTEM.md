@@ -12,7 +12,7 @@ Help visitors actively learn instead of passively browsing.
 - Decision Journal
 - Implementation Playbook
 - Benefits Realization Tracker
-- Medicine Support Hub
+- MedS Hub
 - Proof Room
 
 ## Design rule

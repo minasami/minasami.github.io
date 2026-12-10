@@ -47,13 +47,13 @@
     {"@type": "ProfilePage", "name": "Professional Knowledge Base", "url": "https://minasami.github.io/knowledge/"},
     {"@type": "ProfilePage", "name": "Recruiter Resources", "url": "https://minasami.github.io/recruiter-resources/"},
     {"@type": "WebPage", "name": "Recruiter Quest", "url": "https://minasami.github.io/recruiter-game/"},
-    {"@type": "CreativeWork", "name": "Medicine Support Hub Case Study", "url": "https://minasami.github.io/medicine-support-hub/"},
+    {"@type": "CreativeWork", "name": "MedS Hub Case Study", "url": "https://minasami.github.io/medicine-support-hub/"},
     {"@type": "CreativeWork", "name": "Employee Support Program Transformation", "url": "https://minasami.github.io/employee-support-program/"}
   ],
   "additionalProperty": [
     {"@type": "PropertyValue", "name": "Project and digital delivery experience", "value": "6+ years"},
     {"@type": "PropertyValue", "name": "Healthcare portfolio visibility supported", "value": "EGP 120M+"},
-    {"@type": "PropertyValue", "name": "Medicines integrated in Medicine Support Hub", "value": "86,000+"},
+    {"@type": "PropertyValue", "name": "Medicines integrated in MedS Hub", "value": "86,000+"},
     {"@type": "PropertyValue", "name": "Role-based workflows", "value": "8"},
     {"@type": "PropertyValue", "name": "PMP status", "value": "In Progress"}
   ]

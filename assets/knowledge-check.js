@@ -9,7 +9,7 @@
     '/decision-journal/': ['Why should leaders document transformation decisions?', 'Because assumptions, risks and decision logic are often forgotten later unless they are captured as governance memory.'],
     '/implementation-playbook/': ['What is the purpose of the first 30 days?', 'Align sponsor, workflow, owners, KPIs, risks and governance before execution accelerates.'],
     '/benefits-realization-tracker/': ['Why does go-live not prove success?', 'A system can launch and still fail to create measurable adoption, operational, quality or financial value.'],
-    '/medicine-support-hub/': ['What makes Medicine Support Hub stronger as proof now?', 'It is GitHub-integrated, Vercel-hosted and Supabase-backed, while still keeping claims bounded.'],
+    '/medicine-support-hub/': ['What makes MedS Hub stronger as proof now?', 'It is GitHub-integrated, Vercel-hosted and Supabase-backed, while still keeping claims bounded.'],
     '/proof-room/': ['Why does a Proof Room increase trust?', 'It separates verified evidence from ambition and keeps claims reviewable.']
   };
 

@@ -4,7 +4,7 @@ Use these messages when sharing the platform publicly.
 
 ## Short LinkedIn version
 
-I have been building a digital health leadership platform that connects readiness, implementation, proof, reliability and Medicine Support Hub into one guided experience.
+I have been building a digital health leadership platform that connects readiness, implementation, proof, reliability and MedS Hub into one guided experience.
 
 Explore it here:
 https://minasami.github.io/
@@ -20,7 +20,7 @@ https://minasami.github.io/executive-digital-health-tour/
 
 ## Partner version
 
-Medicine Support Hub is presented as a bounded digital health case study. The platform includes proof routes, reliability and security roadmaps, and clear claim boundaries.
+MedS Hub is presented as a bounded digital health case study. The platform includes proof routes, reliability and security roadmaps, and clear claim boundaries.
 
 Case study:
 https://minasami.github.io/medicine-support-hub/

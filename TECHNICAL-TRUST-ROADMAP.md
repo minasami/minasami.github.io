@@ -4,7 +4,7 @@ This roadmap translates technical maturity work into investor and partner trust.
 
 ## Purpose
 
-Medicine Support Hub is now a GitHub-integrated, Vercel-hosted and Supabase-backed digital health platform. The next credibility step is not louder marketing. It is stronger assurance.
+MedS Hub is now a GitHub-integrated, Vercel-hosted and Supabase-backed digital health platform. The next credibility step is not louder marketing. It is stronger assurance.
 
 ## Current trust signals
 
@@ -68,7 +68,7 @@ Before any serious pilot, prepare:
 
 Say:
 
-> Medicine Support Hub is a GitHub-integrated, Vercel-hosted and Supabase-backed digital health platform with an active technical trust roadmap.
+> MedS Hub is a GitHub-integrated, Vercel-hosted and Supabase-backed digital health platform with an active technical trust roadmap.
 
 Do not say:
 

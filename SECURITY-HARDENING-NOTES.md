@@ -1,6 +1,6 @@
 # Security Hardening Notes
 
-Purpose: track public-safe next steps for Medicine Support Hub security maturity.
+Purpose: track public-safe next steps for MedS Hub security maturity.
 
 Current focus areas:
 

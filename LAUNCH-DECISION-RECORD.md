@@ -4,7 +4,7 @@ Decision: the platform is ready to share as a portfolio-grade digital health lea
 
 ## Ready because
 - Core leadership routes exist.
-- Medicine Support Hub case study exists.
+- MedS Hub case study exists.
 - Proof and claims pages exist.
 - Security and reliability roadmaps exist.
 - Launch and public sharing checklists exist.

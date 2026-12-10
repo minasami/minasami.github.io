@@ -7,7 +7,7 @@ This branch adds a stronger proof, trust and executive-readiness layer to the ca
 - Case Study Proof System
 - Case Study Review Guide
 - Talent Investment Brief
-- Medicine Support Hub deployment evidence
+- MedS Hub deployment evidence
 - Technical Trust Roadmap
 - Executive Digital Health Readiness Assessment upgrade
 

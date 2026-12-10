@@ -15,7 +15,7 @@ Case studies should support both trust and discovery.
 
 ## Priority pages
 
-### Medicine Support Hub
+### MedS Hub
 
 Search angle:
 

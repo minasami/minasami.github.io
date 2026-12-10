@@ -8,7 +8,7 @@ Purpose: define the final review steps before actively sharing the digital healt
 - Digital Health Leadership Operating Loop
 - Digital Health Experience Map
 - Learning Lab
-- Medicine Support Hub Case Study
+- MedS Hub Case Study
 - Proof Review Trail
 - Claims Registry
 

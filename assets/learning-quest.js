@@ -11,8 +11,8 @@
     ['playbook', 'Study the 90-day Playbook', '/implementation-playbook/', 'Turn the decision into staged execution.'],
     ['benefits', 'Review the Benefits Tracker', '/benefits-realization-tracker/', 'Learn how to prove value after go-live.'],
     ['proof', 'Visit the Proof Room', '/proof-room/', 'Check evidence and claim boundaries.'],
-    ['msh', 'Explore Medicine Support Hub', '/medicine-support-hub/', 'See a real digital-health platform case study.'],
-    ['gallery', 'Inspect the Evidence Gallery', '/medicine-support-hub-evidence-gallery/', 'Review safe product evidence from Medicine Support Hub screenshots.'],
+    ['msh', 'Explore MedS Hub', '/medicine-support-hub/', 'See a real digital-health platform case study.'],
+    ['gallery', 'Inspect the Evidence Gallery', '/medicine-support-hub-evidence-gallery/', 'Review safe product evidence from MedS Hub screenshots.'],
     ['techproof', 'Open the Technical Proof Checkpoint', '/technical-proof-checkpoint/', 'Connect live app, GitHub, Vercel, Supabase and proof boundaries.'],
     ['trail', 'Follow the Proof Review Trail', '/proof-review-trail/', 'Review the full evidence path in the right order.'],
     ['action', 'Open the Evidence Action Plan', '/evidence-action-plan/', 'See what proof should be added next.']

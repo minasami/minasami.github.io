@@ -17,7 +17,7 @@ Can a serious visitor quickly understand the work, choose the right path, verify
 | Clarity | A visitor understands the platform purpose within seconds. | Homepage, Command Center, Decision Navigator. |
 | Direction | Each audience has an obvious next step. | Architecture map, navigation, calls to action. |
 | Decision support | Visitors can move from unclear decision to structured brief and readiness view. | Decision Navigator, Decision Brief, Readiness Assessment. |
-| Proof | Strong claims are easy to verify. | Proof Room, Claims Registry, Medicine Support Hub. |
+| Proof | Strong claims are easy to verify. | Proof Room, Claims Registry, MedS Hub. |
 | Trust | Claims stay evidence-backed and bounded. | Accuracy notes, proof links, review guides. |
 | Conversion | Serious visitors can contact, review or continue without confusion. | Contact route, recruiter resources, executive routes. |
 | Maintainability | New changes do not create duplicate routes, duplicate scripts or fragile flows. | Architecture map, shared asset inventory, quality gates. |
@@ -36,7 +36,7 @@ Review these together:
 
 - Decision Brief generation.
 - Readiness report print or save actions.
-- Proof Room and Medicine Support Hub visits.
+- Proof Room and MedS Hub visits.
 - Contact clicks after proof or assessment routes.
 - Recruiter and executive route usage.
 
